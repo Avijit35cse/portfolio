@@ -268,14 +268,14 @@ const Resume = () => {
 
           <div className="space-y-4">
             {/* Project 1 */}
-            <div className="border-l-2 border-blue-600 pl-4 py-0.5">
+            <div className="border-l-2 border-rose-600 pl-4 py-0.5">
               <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
                 <h3 className="text-sm sm:text-base font-bold text-gray-900">
-                  FitLog — Workout Library
+                  WedPlan — Wedding Planning Platform
                 </h3>
-                <div className="flex items-center gap-3 text-xs font-semibold text-blue-600">
+                <div className="flex items-center gap-3 text-xs font-semibold text-rose-600">
                   <a
-                    href="https://b14-a6-fit-log-opal-xi.vercel.app/"
+                    href="https://wedplan-client-avijit.vercel.app"
                     target="_blank"
                     rel="noreferrer"
                     className="hover:underline flex items-center gap-1"
@@ -284,7 +284,7 @@ const Resume = () => {
                   </a>
                   <span>•</span>
                   <a
-                    href="https://github.com/Avijit35cse/B14-A6-Fit-Log"
+                    href="https://github.com/Avijit35cse/wedplan-client"
                     target="_blank"
                     rel="noreferrer"
                     className="hover:underline flex items-center gap-1"
@@ -294,23 +294,23 @@ const Resume = () => {
                 </div>
               </div>
               <p className="text-xs text-gray-500 font-medium mt-0.5">
-                Tech Stack: Next.js, TypeScript, React, Tailwind CSS, DaisyUI, LocalStorage
+                Tech Stack: Next.js, React, TypeScript, Tailwind CSS, Express.js, MongoDB, Better Auth, Stripe
               </p>
               <ul className="mt-1.5 list-disc list-inside text-xs sm:text-sm text-gray-700 space-y-1">
-                <li>Built a responsive workout library with exercise detail pages and workout planning features.</li>
-                <li>Implemented a personal plan, saved workouts, completion tracking, sorting, and LocalStorage persistence.</li>
+                <li>Built a full-stack wedding planning platform where customers browse and search services, submit booking requests, and vendors manage listings, images and bookings from role-based dashboards.</li>
+                <li>Implemented Stripe Checkout with webhook-verified payments for Premium subscriptions and secured the Express/MongoDB API with Better Auth and JWT authorization.</li>
               </ul>
             </div>
 
             {/* Project 2 */}
-            <div className="border-l-2 border-indigo-600 pl-4 py-0.5">
+            <div className="border-l-2 border-teal-600 pl-4 py-0.5">
               <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
                 <h3 className="text-sm sm:text-base font-bold text-gray-900">
-                  Dev-Stack — Developer Technology Explorer
+                  BookNook — Online Library Platform
                 </h3>
-                <div className="flex items-center gap-3 text-xs font-semibold text-indigo-600">
+                <div className="flex items-center gap-3 text-xs font-semibold text-teal-600">
                   <a
-                    href="https://dev-stack-avijit.netlify.app/"
+                    href="https://booknook-client-new.vercel.app/"
                     target="_blank"
                     rel="noreferrer"
                     className="hover:underline flex items-center gap-1"
@@ -319,7 +319,7 @@ const Resume = () => {
                   </a>
                   <span>•</span>
                   <a
-                    href="https://github.com/Avijit35cse/B14-A05-DevStack"
+                    href="https://github.com/Avijit35cse/booknook-client"
                     target="_blank"
                     rel="noreferrer"
                     className="hover:underline flex items-center gap-1"
@@ -329,10 +329,11 @@ const Resume = () => {
                 </div>
               </div>
               <p className="text-xs text-gray-500 font-medium mt-0.5">
-                Tech Stack: React, TypeScript, Tailwind CSS, DaisyUI, Vite
+                Tech Stack: Next.js, TypeScript, Tailwind CSS, Better Auth, Express.js, MongoDB
               </p>
               <ul className="mt-1.5 list-disc list-inside text-xs sm:text-sm text-gray-700 space-y-1">
-                <li>Developed a developer-focused interface for exploring and organizing technology stack choices.</li>
+                <li>Built a full-stack online library where readers browse the catalogue, add books to their shelf, and borrow or return titles with due-date tracking.</li>
+                <li>Implemented secure authentication with Better Auth and a MongoDB-backed Express REST API, keeping book availability in sync across borrows and returns.</li>
               </ul>
             </div>
 
@@ -373,14 +374,14 @@ const Resume = () => {
             </div>
 
             {/* Project 4 */}
-            <div className="border-l-2 border-teal-600 pl-4 py-0.5">
+            <div className="border-l-2 border-blue-600 pl-4 py-0.5">
               <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
                 <h3 className="text-sm sm:text-base font-bold text-gray-900">
-                  BookNook — Online Library Platform
+                  FitLog — Workout Library
                 </h3>
-                <div className="flex items-center gap-3 text-xs font-semibold text-teal-600">
+                <div className="flex items-center gap-3 text-xs font-semibold text-blue-600">
                   <a
-                    href="https://booknook-client-new.vercel.app/"
+                    href="https://b14-a6-fit-log-opal-xi.vercel.app/"
                     target="_blank"
                     rel="noreferrer"
                     className="hover:underline flex items-center gap-1"
@@ -389,7 +390,7 @@ const Resume = () => {
                   </a>
                   <span>•</span>
                   <a
-                    href="https://github.com/Avijit35cse/booknook-client"
+                    href="https://github.com/Avijit35cse/B14-A6-Fit-Log"
                     target="_blank"
                     rel="noreferrer"
                     className="hover:underline flex items-center gap-1"
@@ -399,11 +400,45 @@ const Resume = () => {
                 </div>
               </div>
               <p className="text-xs text-gray-500 font-medium mt-0.5">
-                Tech Stack: Next.js, TypeScript, Tailwind CSS, Better Auth, Express.js, MongoDB
+                Tech Stack: Next.js, TypeScript, React, Tailwind CSS, DaisyUI, LocalStorage
               </p>
               <ul className="mt-1.5 list-disc list-inside text-xs sm:text-sm text-gray-700 space-y-1">
-                <li>Built a full-stack online library where readers browse the catalogue, add books to their shelf, and borrow or return titles with due-date tracking.</li>
-                <li>Implemented secure authentication with Better Auth and a MongoDB-backed Express REST API, keeping book availability in sync across borrows and returns.</li>
+                <li>Built a responsive workout library with exercise detail pages and workout planning features.</li>
+                <li>Implemented a personal plan, saved workouts, completion tracking, sorting, and LocalStorage persistence.</li>
+              </ul>
+            </div>
+
+            {/* Project 5 */}
+            <div className="border-l-2 border-indigo-600 pl-4 py-0.5">
+              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+                <h3 className="text-sm sm:text-base font-bold text-gray-900">
+                  Dev-Stack — Developer Technology Explorer
+                </h3>
+                <div className="flex items-center gap-3 text-xs font-semibold text-indigo-600">
+                  <a
+                    href="https://dev-stack-avijit.netlify.app/"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="hover:underline flex items-center gap-1"
+                  >
+                    Live Demo <HiExternalLink />
+                  </a>
+                  <span>•</span>
+                  <a
+                    href="https://github.com/Avijit35cse/B14-A05-DevStack"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="hover:underline flex items-center gap-1"
+                  >
+                    Repository <HiExternalLink />
+                  </a>
+                </div>
+              </div>
+              <p className="text-xs text-gray-500 font-medium mt-0.5">
+                Tech Stack: React, TypeScript, Tailwind CSS, DaisyUI, Vite
+              </p>
+              <ul className="mt-1.5 list-disc list-inside text-xs sm:text-sm text-gray-700 space-y-1">
+                <li>Developed a developer-focused interface for exploring and organizing technology stack choices.</li>
               </ul>
             </div>
           </div>
